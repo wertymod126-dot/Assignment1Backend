@@ -21,7 +21,8 @@ function getCategory(bmi) {
     if (bmi < 18.5) return { label: 'Underweight', cls: 'underweight' };
     if (bmi < 25)   return { label: 'Normal weight', cls: 'normal' };
     if (bmi < 30)   return { label: 'Overweight', cls: 'overweight' };
-    return { label: 'Obese', cls: 'obese' };
+    if (bmi < 40)   return { label: 'Obese', cls: 'obese' };
+    return { label: 'Severe Obesity', cls: 'severeobesity' };
 }
 
 module.exports = { parseInput, calculateBmi, getCategory };

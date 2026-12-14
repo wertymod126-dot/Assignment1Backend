@@ -20,3 +20,4 @@ app.post('/calculate-bmi', (req, res) => {
 });
 
 app.listen(PORT, () => console.log(`Running at http://localhost:${PORT}`));
+

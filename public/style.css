@@ -127,10 +127,17 @@ button:focus-visible {
     border-color: #f0dc8b;
 }
 
+
 .result.obese {
     background: #f8d7da;
     color: #721c24;
     border-color: #f1aeb5;
+}
+
+.result.severeobesity {
+    background: #fbabb2;
+    color: #da0317;
+    border-color: #aa4952;
 }
 
 /* ---------- Small screens ---------- */
